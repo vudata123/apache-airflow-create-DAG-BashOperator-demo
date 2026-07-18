@@ -1,0 +1,22 @@
+# Airflow runtime artifacts
+data/*
+!data/.gitkeep
+logs/
+airflow.db
+webserver_config.py
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
